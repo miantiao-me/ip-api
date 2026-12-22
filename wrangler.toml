@@ -1,3 +1,5 @@
 name = "ip-api"
+workers_dev = false
+preview_urls = false
 main = "src/index.js"
 compatibility_date = "2023-11-24"
